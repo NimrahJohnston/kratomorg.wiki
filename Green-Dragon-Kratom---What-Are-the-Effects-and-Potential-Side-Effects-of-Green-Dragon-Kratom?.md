@@ -19,6 +19,9 @@ Green Dragon also helps people overcome anxiety, shyness, and social fears. The 
 Related Articles
 
 [Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+
 [Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+
 [Tramadol and Kratom Combination Interactions](https://github.com/NimrahJohnston/kratomorg/wiki/Tramadol-and-Kratom-Combination-Interactions)
+
 [Top Kratom Companies in Illinois - How to Find Trustworthy Kratom Suppliers in Illinois](https://github.com/NimrahJohnston/kratomorg/wiki/Top-Kratom-Companies-in-Illinois---How-to-Find-Trustworthy-Kratom-Suppliers-in-Illinois)
