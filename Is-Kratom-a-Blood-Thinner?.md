@@ -13,3 +13,10 @@ One case report showed that kratom use could lead to fatalities. The 26-year-old
 Another possible kratom side effect is tonic-clonic seizures. These seizures are characterized by violent muscle contractions. In addition, a large amount of kratom can also cause a significant increase in blood pressure.
 
 Cardiotoxicity has been associated with kratom use in conjunction with other psychoactive drugs. In fact, the use of kratom and other psychoactive drugs has been associated with fatalities. However, the majority of these fatalities are related to other underlying medical conditions.
+
+Related Articles
+
+[Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+[Tramadol and Kratom Combination Interactions](https://github.com/NimrahJohnston/kratomorg/wiki/Tramadol-and-Kratom-Combination-Interactions)
+[Green Dragon Kratom - What Are the Effects and Potential Side Effects of Green Dragon Kratom?](https://github.com/NimrahJohnston/kratomorg/wiki/Green-Dragon-Kratom---What-Are-the-Effects-and-Potential-Side-Effects-of-Green-Dragon-Kratom%3F)
+[Top Kratom Companies in Illinois - How to Find Trustworthy Kratom Suppliers in Illinois](https://github.com/NimrahJohnston/kratomorg/wiki/Top-Kratom-Companies-in-Illinois---How-to-Find-Trustworthy-Kratom-Suppliers-in-Illinois)
