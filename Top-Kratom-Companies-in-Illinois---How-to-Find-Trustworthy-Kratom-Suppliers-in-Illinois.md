@@ -19,3 +19,10 @@ Kratom isn't federally regulated, but it's expected to be widely accepted. Sever
 Despite these lingering concerns, kratom is still considered popular among alternative health enthusiasts in Illinois. If you're considering purchasing kratom, you should look for stores with simple payment methods and a reliable supplier. In addition, you should avoid buying from stores that aren't honest. You'll be much safer if you buy online. You should also check for free shipping options. Some sites are compiling a [list of kratom vendors](https://kratom.org/vendors/) and rank them from best to worst. It would be a great reference for you on deciding where to buy kratom from.
 
 If you want to buy kratom in Illinois, you should look for vendors who offer high-quality products at affordable prices. You can do this by consulting online reviews and asking friends and family. You should also be wary of overpriced products, since you don't want to end up with a product that's fake or doesn't meet your quality standards.
+
+Related Articles
+
+[Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+[Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+[Tramadol and Kratom Combination Interactions](https://github.com/NimrahJohnston/kratomorg/wiki/Tramadol-and-Kratom-Combination-Interactions)
+[Green Dragon Kratom - What Are the Effects and Potential Side Effects of Green Dragon Kratom?](https://github.com/NimrahJohnston/kratomorg/wiki/Green-Dragon-Kratom---What-Are-the-Effects-and-Potential-Side-Effects-of-Green-Dragon-Kratom%3F)
