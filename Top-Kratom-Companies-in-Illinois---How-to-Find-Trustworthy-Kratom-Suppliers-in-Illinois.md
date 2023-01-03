@@ -23,6 +23,9 @@ If you want to buy kratom in Illinois, you should look for vendors who offer hig
 Related Articles
 
 [Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+
 [Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+
 [Tramadol and Kratom Combination Interactions](https://github.com/NimrahJohnston/kratomorg/wiki/Tramadol-and-Kratom-Combination-Interactions)
+
 [Green Dragon Kratom - What Are the Effects and Potential Side Effects of Green Dragon Kratom?](https://github.com/NimrahJohnston/kratomorg/wiki/Green-Dragon-Kratom---What-Are-the-Effects-and-Potential-Side-Effects-of-Green-Dragon-Kratom%3F)
