@@ -9,3 +9,10 @@ Taking Tramadol and Kratom can be dangerous if you are pregnant or lactating. It
 
 Kratom is a drug that has both medicinal and recreational potential. It is a plant, and does not show up on an IA urine test for opiates. The chemical structure of Kratom is very different from that of other opioids. It has a short half-life, meaning it takes a relatively long time to wear off. It can cause initial withdrawal symptoms, but the symptoms will fade after two to three days of redosing the kratom.
 Kratom and Tramadol are often used together because they both provide strong pain relief. It is a stimulant and an opioid, which means it can cause physical dependence and withdrawal symptoms if used in high doses. It is also very habit-forming.
+
+Related Articles
+
+[Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+[Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+[Green Dragon Kratom - What Are the Effects and Potential Side Effects of Green Dragon Kratom?](https://github.com/NimrahJohnston/kratomorg/wiki/Green-Dragon-Kratom---What-Are-the-Effects-and-Potential-Side-Effects-of-Green-Dragon-Kratom%3F)
+[Top Kratom Companies in Illinois - How to Find Trustworthy Kratom Suppliers in Illinois](https://github.com/NimrahJohnston/kratomorg/wiki/Top-Kratom-Companies-in-Illinois---How-to-Find-Trustworthy-Kratom-Suppliers-in-Illinois)
