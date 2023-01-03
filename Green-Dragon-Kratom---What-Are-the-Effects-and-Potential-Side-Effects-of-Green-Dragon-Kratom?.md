@@ -15,3 +15,10 @@ If you are new to Kratom, you may want to start with a small dose. One gram shou
 If you're taking Green Dragon for pain relief, you'll want to be careful about taking more than three to six grams. This can be uncomfortable for some people, and can interfere with stimulation at higher doses. However, you can still experience relief from pain at a lower dose. The pain relief you get with Green Dragon will last for a few hours, but you should try to avoid taking this strain at the same time as a painkiller.
 
 Green Dragon also helps people overcome anxiety, shyness, and social fears. The euphoria you get from this strain will help you relax, and make you more socially active. The effects will last for about three to six hours, and will give you a sense of euphoria. The effects will also boost your mood, which can be a big help for depression sufferers.
+
+Related Articles
+
+[Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+[Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+[Tramadol and Kratom Combination Interactions](https://github.com/NimrahJohnston/kratomorg/wiki/Tramadol-and-Kratom-Combination-Interactions)
+[Top Kratom Companies in Illinois - How to Find Trustworthy Kratom Suppliers in Illinois](https://github.com/NimrahJohnston/kratomorg/wiki/Top-Kratom-Companies-in-Illinois---How-to-Find-Trustworthy-Kratom-Suppliers-in-Illinois)
