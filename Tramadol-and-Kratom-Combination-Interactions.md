@@ -13,6 +13,9 @@ Kratom and Tramadol are often used together because they both provide strong pai
 Related Articles
 
 [Kratom.org - Kratom Education Resource](https://github.com/NimrahJohnston/kratomorg/wiki/Kratom.org---Kratom-Education-Resource)
+
 [Is Kratom a Blood Thinner?](https://github.com/NimrahJohnston/kratomorg/wiki/Is-Kratom-a-Blood-Thinner%3F)
+
 [Green Dragon Kratom - What Are the Effects and Potential Side Effects of Green Dragon Kratom?](https://github.com/NimrahJohnston/kratomorg/wiki/Green-Dragon-Kratom---What-Are-the-Effects-and-Potential-Side-Effects-of-Green-Dragon-Kratom%3F)
+
 [Top Kratom Companies in Illinois - How to Find Trustworthy Kratom Suppliers in Illinois](https://github.com/NimrahJohnston/kratomorg/wiki/Top-Kratom-Companies-in-Illinois---How-to-Find-Trustworthy-Kratom-Suppliers-in-Illinois)
